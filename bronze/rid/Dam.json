@@ -1,0 +1,492 @@
+{
+    "document": "https:\/\/app.rid.go.th\/reservoir\/api\/document\/dam",
+    "date": "2026-03-15",
+    "total": 35,
+    "data": [
+        {
+            "region": "\u0e20\u0e32\u0e04\u0e40\u0e2b\u0e19\u0e37\u0e2d",
+            "dam": [
+                {
+                    "id": "100104",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e21\u0e48\u0e01\u0e27\u0e07\u0e2d\u0e38\u0e14\u0e21\u0e18\u0e32\u0e23\u0e32",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 295,
+                    "storage": 263,
+                    "active_storage": 249,
+                    "dead_storage": 14,
+                    "volume": 203.59,
+                    "percent_storage": 77.41,
+                    "inflow": 0.28,
+                    "outflow": 0.79
+                },
+                {
+                    "id": "100105",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e01\u0e34\u0e48\u0e27\u0e25\u0e21",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 106.22,
+                    "storage": 106.22,
+                    "active_storage": 102.67,
+                    "dead_storage": 3.55,
+                    "volume": 69.12,
+                    "percent_storage": 65.07,
+                    "inflow": 2.76,
+                    "outflow": 0.37
+                },
+                {
+                    "id": "100106",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e01\u0e34\u0e48\u0e27\u0e04\u0e2d\u0e2b\u0e21\u0e32",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 208.6,
+                    "storage": 170,
+                    "active_storage": 163.8,
+                    "dead_storage": 6.2,
+                    "volume": 137.08,
+                    "percent_storage": 80.64,
+                    "inflow": 0.49,
+                    "outflow": 2.22
+                },
+                {
+                    "id": "100107",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e04\u0e27\u0e19\u0e49\u0e2d\u0e22\u0e1a\u0e33\u0e23\u0e38\u0e07\u0e41\u0e14\u0e19",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 1080,
+                    "storage": 939,
+                    "active_storage": 896,
+                    "dead_storage": 43,
+                    "volume": 508.3,
+                    "percent_storage": 54.13,
+                    "inflow": 0.01,
+                    "outflow": 4.32
+                },
+                {
+                    "id": "100108",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e21\u0e48\u0e21\u0e2d\u0e01",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 110,
+                    "storage": 110,
+                    "active_storage": 94.1,
+                    "dead_storage": 15.9,
+                    "volume": 42.03,
+                    "percent_storage": 38.21,
+                    "inflow": null,
+                    "outflow": 0.99
+                },
+                {
+                    "id": "200101",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e20\u0e39\u0e21\u0e34\u0e1e\u0e25",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 13462,
+                    "storage": 13462,
+                    "active_storage": 9662,
+                    "dead_storage": 3800,
+                    "volume": 10260.73,
+                    "percent_storage": 76.22,
+                    "inflow": 9.24,
+                    "outflow": 45
+                },
+                {
+                    "id": "200102",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e2a\u0e34\u0e23\u0e34\u0e01\u0e34\u0e15\u0e34\u0e4c",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 10508,
+                    "storage": 9510,
+                    "active_storage": 6660,
+                    "dead_storage": 2850,
+                    "volume": 6845.69,
+                    "percent_storage": 71.98,
+                    "inflow": 4.12,
+                    "outflow": 25.2
+                },
+                {
+                    "id": "200103",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e21\u0e48\u0e07\u0e31\u0e14\u0e2a\u0e21\u0e1a\u0e39\u0e23\u0e13\u0e4c\u0e0a\u0e25",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 323,
+                    "storage": 265,
+                    "active_storage": 253,
+                    "dead_storage": 12,
+                    "volume": 227.08,
+                    "percent_storage": 85.69,
+                    "inflow": 0.45,
+                    "outflow": 1.09
+                }
+            ]
+        },
+        {
+            "region": "\u0e20\u0e32\u0e04\u0e15\u0e30\u0e27\u0e31\u0e19\u0e2d\u0e2d\u0e01\u0e40\u0e09\u0e35\u0e22\u0e07\u0e40\u0e2b\u0e19\u0e37\u0e2d",
+            "dam": [
+                {
+                    "id": "100201",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e2b\u0e49\u0e27\u0e22\u0e2b\u0e25\u0e27\u0e07",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 135.57,
+                    "storage": 135.57,
+                    "active_storage": 128.98,
+                    "dead_storage": 6.59,
+                    "volume": 72.81,
+                    "percent_storage": 53.71,
+                    "inflow": null,
+                    "outflow": 0.51
+                },
+                {
+                    "id": "100202",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e19\u0e49\u0e33\u0e2d\u0e39\u0e19",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 780,
+                    "storage": 520,
+                    "active_storage": 475,
+                    "dead_storage": 45,
+                    "volume": 293.22,
+                    "percent_storage": 56.39,
+                    "inflow": 0.15,
+                    "outflow": 1.53
+                },
+                {
+                    "id": "100206",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e25\u0e33\u0e1b\u0e32\u0e27",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 2450,
+                    "storage": 1980,
+                    "active_storage": 1880,
+                    "dead_storage": 100,
+                    "volume": 1130.62,
+                    "percent_storage": 57.1,
+                    "inflow": 0.34,
+                    "outflow": 5.68
+                },
+                {
+                    "id": "100207",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e25\u0e33\u0e15\u0e30\u0e04\u0e2d\u0e07",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 445,
+                    "storage": 314.49,
+                    "active_storage": 291.79,
+                    "dead_storage": 22.7,
+                    "volume": 128.95,
+                    "percent_storage": 41,
+                    "inflow": null,
+                    "outflow": 0.35
+                },
+                {
+                    "id": "100208",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e25\u0e33\u0e1e\u0e23\u0e30\u0e40\u0e1e\u0e25\u0e34\u0e07",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 242,
+                    "storage": 155,
+                    "active_storage": 153.6,
+                    "dead_storage": 1.4,
+                    "volume": 78.58,
+                    "percent_storage": 50.7,
+                    "inflow": null,
+                    "outflow": 0.24
+                },
+                {
+                    "id": "100209",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e21\u0e39\u0e25\u0e1a\u0e19",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 350,
+                    "storage": 141,
+                    "active_storage": 134,
+                    "dead_storage": 7,
+                    "volume": 61.35,
+                    "percent_storage": 43.51,
+                    "inflow": 0.02,
+                    "outflow": 0.08
+                },
+                {
+                    "id": "100210",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e25\u0e33\u0e41\u0e0a\u0e30",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 325,
+                    "storage": 275,
+                    "active_storage": 268,
+                    "dead_storage": 7,
+                    "volume": 172.54,
+                    "percent_storage": 62.74,
+                    "inflow": 0.04,
+                    "outflow": 1.24
+                },
+                {
+                    "id": "100211",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e25\u0e33\u0e19\u0e32\u0e07\u0e23\u0e2d\u0e07",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 196.67,
+                    "storage": 121.41,
+                    "active_storage": 118.41,
+                    "dead_storage": 3,
+                    "volume": 54.21,
+                    "percent_storage": 44.65,
+                    "inflow": 0.05,
+                    "outflow": null
+                },
+                {
+                    "id": "200203",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e19\u0e49\u0e33\u0e1e\u0e38\u0e07",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 200,
+                    "storage": 165,
+                    "active_storage": 157,
+                    "dead_storage": 8,
+                    "volume": 114.53,
+                    "percent_storage": 69.41,
+                    "inflow": null,
+                    "outflow": 0.6
+                },
+                {
+                    "id": "200204",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e08\u0e38\u0e2c\u0e32\u0e20\u0e23\u0e13\u0e4c",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 181,
+                    "storage": 164,
+                    "active_storage": 127,
+                    "dead_storage": 37,
+                    "volume": 108.94,
+                    "percent_storage": 66.43,
+                    "inflow": 0.21,
+                    "outflow": 1.32
+                },
+                {
+                    "id": "200205",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e2d\u0e38\u0e1a\u0e25\u0e23\u0e31\u0e15\u0e19\u0e4c",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 2431,
+                    "storage": 2431,
+                    "active_storage": 1850,
+                    "dead_storage": 581,
+                    "volume": 1469.25,
+                    "percent_storage": 60.44,
+                    "inflow": null,
+                    "outflow": 8.02
+                },
+                {
+                    "id": "200212",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e2a\u0e34\u0e23\u0e34\u0e19\u0e18\u0e23",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 1966,
+                    "storage": 1966,
+                    "active_storage": 1134.62,
+                    "dead_storage": 831.38,
+                    "volume": 1206.48,
+                    "percent_storage": 61.37,
+                    "inflow": null,
+                    "outflow": 2.04
+                }
+            ]
+        },
+        {
+            "region": "\u0e20\u0e32\u0e04\u0e01\u0e25\u0e32\u0e07",
+            "dam": [
+                {
+                    "id": "100301",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e1b\u0e48\u0e32\u0e2a\u0e31\u0e01\u0e0a\u0e25\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e4c",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 960,
+                    "storage": 960,
+                    "active_storage": 957,
+                    "dead_storage": 3,
+                    "volume": 410.21,
+                    "percent_storage": 42.73,
+                    "inflow": null,
+                    "outflow": 3.46
+                },
+                {
+                    "id": "100302",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e17\u0e31\u0e1a\u0e40\u0e2a\u0e25\u0e32",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 190,
+                    "storage": 160,
+                    "active_storage": 143,
+                    "dead_storage": 17,
+                    "volume": 111.69,
+                    "percent_storage": 69.81,
+                    "inflow": null,
+                    "outflow": null
+                },
+                {
+                    "id": "100303",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e01\u0e23\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e27",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 390,
+                    "storage": 299,
+                    "active_storage": 259,
+                    "dead_storage": 40,
+                    "volume": 199.36,
+                    "percent_storage": 66.68,
+                    "inflow": 0.1,
+                    "outflow": 1.53
+                }
+            ]
+        },
+        {
+            "region": "\u0e20\u0e32\u0e04\u0e15\u0e30\u0e27\u0e31\u0e19\u0e15\u0e01",
+            "dam": [
+                {
+                    "id": "200401",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e28\u0e23\u0e35\u0e19\u0e04\u0e23\u0e34\u0e19\u0e17\u0e23\u0e4c",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 18770,
+                    "storage": 17745,
+                    "active_storage": 7480,
+                    "dead_storage": 10265,
+                    "volume": 15650.54,
+                    "percent_storage": 88.2,
+                    "inflow": 4.95,
+                    "outflow": 19.94
+                },
+                {
+                    "id": "200402",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e27\u0e0a\u0e34\u0e23\u0e32\u0e25\u0e07\u0e01\u0e23\u0e13",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 11000,
+                    "storage": 8860,
+                    "active_storage": 5848,
+                    "dead_storage": 3012,
+                    "volume": 5152.65,
+                    "percent_storage": 58.16,
+                    "inflow": null,
+                    "outflow": 32.1
+                }
+            ]
+        },
+        {
+            "region": "\u0e20\u0e32\u0e04\u0e15\u0e30\u0e27\u0e31\u0e19\u0e2d\u0e2d\u0e01",
+            "dam": [
+                {
+                    "id": "100501",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e02\u0e38\u0e19\u0e14\u0e48\u0e32\u0e19\u0e1b\u0e23\u0e32\u0e01\u0e32\u0e23\u0e0a\u0e25",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 224.9,
+                    "storage": 224,
+                    "active_storage": 219.48,
+                    "dead_storage": 4.52,
+                    "volume": 69.74,
+                    "percent_storage": 31.13,
+                    "inflow": null,
+                    "outflow": 1.53
+                },
+                {
+                    "id": "100502",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e04\u0e25\u0e2d\u0e07\u0e2a\u0e35\u0e22\u0e31\u0e14",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 450,
+                    "storage": 420,
+                    "active_storage": 390,
+                    "dead_storage": 30,
+                    "volume": 36.94,
+                    "percent_storage": 8.8,
+                    "inflow": null,
+                    "outflow": 0.06
+                },
+                {
+                    "id": "100503",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e1a\u0e32\u0e07\u0e1e\u0e23\u0e30",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 127,
+                    "storage": 117,
+                    "active_storage": 104.94,
+                    "dead_storage": 12.06,
+                    "volume": 72.73,
+                    "percent_storage": 62.16,
+                    "inflow": null,
+                    "outflow": 0.51
+                },
+                {
+                    "id": "100504",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e2b\u0e19\u0e2d\u0e07\u0e1b\u0e25\u0e32\u0e44\u0e2b\u0e25",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 205.85,
+                    "storage": 163.75,
+                    "active_storage": 150.25,
+                    "dead_storage": 13.5,
+                    "volume": 105.55,
+                    "percent_storage": 64.46,
+                    "inflow": null,
+                    "outflow": 0.53
+                },
+                {
+                    "id": "100505",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e1b\u0e23\u0e30\u0e41\u0e2a\u0e23\u0e4c",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 322,
+                    "storage": 295,
+                    "active_storage": 275,
+                    "dead_storage": 20,
+                    "volume": 210.64,
+                    "percent_storage": 71.4,
+                    "inflow": null,
+                    "outflow": 0.43
+                },
+                {
+                    "id": "100514",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e19\u0e24\u0e1a\u0e14\u0e34\u0e19\u0e17\u0e23\u0e08\u0e34\u0e19\u0e14\u0e32",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 338,
+                    "storage": 295,
+                    "active_storage": 280.75,
+                    "dead_storage": 14.25,
+                    "volume": 160.34,
+                    "percent_storage": 54.35,
+                    "inflow": null,
+                    "outflow": 1.11
+                }
+            ]
+        },
+        {
+            "region": "\u0e20\u0e32\u0e04\u0e43\u0e15\u0e49",
+            "dam": [
+                {
+                    "id": "100602",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e1b\u0e23\u0e32\u0e13\u0e1a\u0e38\u0e23\u0e35",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 490,
+                    "storage": 391,
+                    "active_storage": 373.41,
+                    "dead_storage": 17.59,
+                    "volume": 143.24,
+                    "percent_storage": 36.63,
+                    "inflow": null,
+                    "outflow": 0.35
+                },
+                {
+                    "id": "200601",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e01\u0e48\u0e07\u0e01\u0e23\u0e30\u0e08\u0e32\u0e19",
+                    "owner": "\u0e01\u0e23\u0e21\u0e0a\u0e25\u0e1b\u0e23\u0e30\u0e17\u0e32\u0e19",
+                    "capacity": 900,
+                    "storage": 710,
+                    "active_storage": 645,
+                    "dead_storage": 65,
+                    "volume": 380.34,
+                    "percent_storage": 53.57,
+                    "inflow": 0.64,
+                    "outflow": 3.28
+                },
+                {
+                    "id": "200603",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e23\u0e31\u0e0a\u0e0a\u0e1b\u0e23\u0e30\u0e20\u0e32",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 6144,
+                    "storage": 5638.84,
+                    "active_storage": 4287.3,
+                    "dead_storage": 1351.54,
+                    "volume": 4041.98,
+                    "percent_storage": 71.68,
+                    "inflow": 0.64,
+                    "outflow": 14.81
+                },
+                {
+                    "id": "200604",
+                    "name": "\u0e40\u0e02\u0e37\u0e48\u0e2d\u0e19\u0e1a\u0e32\u0e07\u0e25\u0e32\u0e07",
+                    "owner": "\u0e01\u0e32\u0e23\u0e44\u0e1f\u0e1f\u0e49\u0e32",
+                    "capacity": 1590,
+                    "storage": 1454.36,
+                    "active_storage": 1178.08,
+                    "dead_storage": 276.28,
+                    "volume": 1002.7,
+                    "percent_storage": 68.94,
+                    "inflow": 1.89,
+                    "outflow": 3.05
+                }
+            ]
+        }
+    ]
+}

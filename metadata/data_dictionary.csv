@@ -1,0 +1,14 @@
+layer,table_name,field_name,data_type,description,source_system,quality_rule
+bronze,bronze_tmd,WmoStationNumber,string,รหัสสถานีตรวจอากาศ,TMD,not null + part of primary key
+bronze,bronze_tmd,DateTime,datetime,เวลาตรวจวัด,TMD,not null + part of primary key
+bronze,bronze_tmd,Rainfall,double,ปริมาณฝน 3 ชั่วโมง,TMD,must be >= 0
+bronze,bronze_rid,id,string,รหัสเขื่อน,RID,not null + part of primary key
+bronze,bronze_rid,date,date,วันที่ข้อมูลเขื่อน,RID,not null + part of primary key
+bronze,bronze_rid,percent_storage,double,เปอร์เซ็นต์น้ำในเขื่อน,RID,must be between 0 and 100
+bronze,bronze_gistda,TB_IDN,string,รหัสตำบล,GISTDA,not null + part of primary key
+bronze,bronze_gistda,event_year,int,ปีของเหตุการณ์น้ำท่วม,GISTDA,not null + part of primary key
+silver,silver_weather_obs,data_quality_status,string,สถานะคุณภาพข้อมูล,TMD,valid/warning/invalid
+silver,silver_dam_daily,data_quality_status,string,สถานะคุณภาพข้อมูล,RID,valid/warning/invalid
+silver,silver_flood_event,data_quality_status,string,สถานะคุณภาพข้อมูล,GISTDA,valid/warning/invalid
+gold,gold_risk_detail,risk_score,int,คะแนนความเสี่ยงน้ำท่วมรวม 0-100,Derived,derived from rainfall + dam + flood history
+gold,gold_risk_detail,risk_level,string,ระดับความเสี่ยงน้ำท่วม,Derived,Low/Moderate/High/Critical

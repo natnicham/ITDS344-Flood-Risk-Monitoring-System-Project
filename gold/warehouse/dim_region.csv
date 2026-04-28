@@ -1,0 +1,7 @@
+﻿region_id,region_name_th,region_name_en,created_at,pipeline_run_id
+1,ภาคกลาง,Central,2026-04-28 21:01:17,422dd5ee-4f7d-4f95-85b8-faeef957b26a
+2,ภาคตะวันตก,West,2026-04-28 21:01:17,422dd5ee-4f7d-4f95-85b8-faeef957b26a
+3,ภาคตะวันออก,East,2026-04-28 21:01:17,422dd5ee-4f7d-4f95-85b8-faeef957b26a
+4,ภาคตะวันออกเฉียงเหนือ,Northeast,2026-04-28 21:01:17,422dd5ee-4f7d-4f95-85b8-faeef957b26a
+5,ภาคเหนือ,North,2026-04-28 21:01:17,422dd5ee-4f7d-4f95-85b8-faeef957b26a
+6,ภาคใต้,South,2026-04-28 21:01:17,422dd5ee-4f7d-4f95-85b8-faeef957b26a
